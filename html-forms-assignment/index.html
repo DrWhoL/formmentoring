@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+
+    <form enctype="multipart/form-data" method="post" action="#">
+        <fieldset>
+            <legend>Personal Details</legend>
+            
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required placeholder="name and surname">
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="12334@gmail.com">
+
+            <label for="number">Phone</label>
+            <input type="tel" id="number" name="number" required placeholder="+995-xxx-xx-xx-xx">
+        </fieldset>
+
+        <fieldset>
+            <legend>Job Details</legend>
+
+            <label for="position">Position Applied For:</label>
+            <select id="position" name="position">
+                <option value="">---Select a Position---</option>
+                <option value="Frontend Dev">Frontend Dev</option>
+                <option value="Backend Dev">Backend Dev</option>
+                <option value="Full Stack Dev">Full Stack Dev</option>
+            </select>
+
+            <p>Experience Level:</p>
+
+            <input type="radio" id="Junior" name="boom" value="junior">
+            <label for="Junior">Junior</label>
+
+            <input type="radio" id="Middle" name="boom" value="mid-level">
+            <label for="Middle">Mid-Level</label>
+
+            <input type="radio" id="Senior" name="boom" value="senior">
+            <label for="Senior">Senior</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Skills</legend>
+
+            <label for="html">HTML</label>
+            <input type="checkbox" id="html" name="TMNT" value="html">
+
+            <label for="css">CSS</label>
+            <input type="checkbox" id="css" name="TMNT" value="css">
+
+            <label for="JS">JavaScript</label>
+            <input type="checkbox" id="JS" name="TMNT" value="JS">
+
+            <label for="Python">Python</label>
+            <input type="checkbox" id="Python" name="TMNT" value="Python">
+        </fieldset> 
+
+            <label for="resume">Resume</label>
+            <input type="file" id="resume" name="resume" accept=".pdf">
+
+            <label for="letter">Cover Letter:</label>
+            <textarea id="letter" name="letter" rows="5" placeholder="write there"></textarea>
+
+            <label for="terms">I agree to the Terms and Conditions</label>
+            <input type="checkbox" id="terms" name="terms" required>
+
+            <input type="submit" value="Apply Now">
+    </form>
+
+</body>
+
+
+</html>
